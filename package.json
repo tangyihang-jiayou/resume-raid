@@ -1,0 +1,13 @@
+{
+  "name": "resume-raid",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test tests/raid.test.js",
+    "pack": "node tools/pack.js",
+    "smoke": "node tests/browser.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}
